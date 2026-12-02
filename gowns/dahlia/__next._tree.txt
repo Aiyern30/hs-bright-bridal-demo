@@ -1,0 +1,10 @@
+:HL["/hs-bright-bridal-demo/_next/static/chunks/0bp1yg-ra0cp7.css","style"]
+:HL["/hs-bright-bridal-demo/_next/static/media/cormorant_garamond_latin_400_italic-s.p.1zhb_kb4w2oq1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hs-bright-bridal-demo/_next/static/media/cormorant_garamond_latin_400_normal-s.p.1fm7t8dmldrtt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hs-bright-bridal-demo/_next/static/media/cormorant_garamond_latin_500_normal-s.p.1ua6lqq3rsqyo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hs-bright-bridal-demo/_next/static/media/manrope_latin_400_normal-s.p.2xa18tgv2np2i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hs-bright-bridal-demo/_next/static/media/manrope_latin_600_normal-s.p.2ybi4mo9-3upl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hs-bright-bridal-demo/_next/static/media/manrope_latin_700_normal-s.p.22dwiag9_pj68.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"path","t":"oc","k":"gowns/dahlia","s":[]},"h":65632,"c":"$Q2"}]]
+0:{"b":"3b1U5hTSzOkxsephAgwU7","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

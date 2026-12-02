@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://aiyern30.github.io/hs-bright-bridal-demo/sitemap.xml

@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/hs-bright-bridal-demo/_next/static/chunks/1ua2kfq9s-me6.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/hs-bright-bridal-demo/_next/static/chunks/0if9nka_omni3.js"
+6:"/hs-bright-bridal-demo/_next/static/chunks/3h7oexqvb7hh8.js"
+7:I[93375,["$2","$5","$6"],"MissingPage"]
+e:I[93375,["$2","$5","$6"],"Site"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:I[27201,["$2"],"IconMark"]
+:HL["/hs-bright-bridal-demo/_next/static/chunks/0bp1yg-ra0cp7.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Le",null,{"lang":"en","path":"/about-this-demo"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://aiyern30.github.io/hs-bright-bridal-demo/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About This Demo\",\"item\":\"https://aiyern30.github.io/hs-bright-bridal-demo/about-this-demo/\"}]}]}"}}]],[["$","script","script-0",{"src":"/hs-bright-bridal-demo/_next/static/chunks/0if9nka_omni3.js","async":true}],["$","script","script-1",{"src":"/hs-bright-bridal-demo/_next/static/chunks/3h7oexqvb7hh8.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"path","t":"oc","k":"about-this-demo","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/hs-bright-bridal-demo/_next/static/chunks/0bp1yg-ra0cp7.css","precedence":"next"}],["$","script","script-0",{"src":"/hs-bright-bridal-demo/_next/static/chunks/1ua2kfq9s-me6.js","async":true}]],["$","html",null,{"lang":"en-MY","className":"uXSJVW_variable _1GqJ6a_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","$L7",null,{"lang":"en"}],[]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"About This Demo | HS BRIGHT Bridal"}],["$","meta","1",{"name":"description","content":"Learn about the KinetiqIT bridal catalogue and fitting request demonstration."}],["$","meta","2",{"name":"application-name","content":"HS BRIGHT Bridal"}],["$","link","3",{"rel":"canonical","href":"https://aiyern30.github.io/hs-bright-bridal-demo/about-this-demo/"}],["$","link","4",{"rel":"alternate","hrefLang":"en-MY","href":"https://aiyern30.github.io/hs-bright-bridal-demo/about-this-demo/"}],["$","link","5",{"rel":"alternate","hrefLang":"ms-MY","href":"https://aiyern30.github.io/hs-bright-bridal-demo/ms/about-this-demo/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://aiyern30.github.io/hs-bright-bridal-demo/about-this-demo/"}],["$","meta","7",{"property":"og:title","content":"About This Demo | HS BRIGHT Bridal"}],["$","meta","8",{"property":"og:description","content":"Learn about the KinetiqIT bridal catalogue and fitting request demonstration."}],["$","meta","9",{"property":"og:url","content":"https://aiyern30.github.io/hs-bright-bridal-demo/about-this-demo/"}],["$","meta","10",{"property":"og:site_name","content":"HS BRIGHT Bridal"}],["$","meta","11",{"property":"og:locale","content":"en_MY"}],["$","meta","12",{"property":"og:image","content":"https://aiyern30.github.io/hs-bright-bridal-demo/images/hero-nikah.webp"}],["$","meta","13",{"property":"og:image:alt","content":"About This Demo | HS BRIGHT Bridal"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"About This Demo | HS BRIGHT Bridal"}],["$","meta","17",{"name":"twitter:description","content":"Learn about the KinetiqIT bridal catalogue and fitting request demonstration."}],["$","meta","18",{"name":"twitter:image","content":"https://aiyern30.github.io/hs-bright-bridal-demo/images/hero-nikah.webp"}],["$","link","19",{"rel":"icon","href":"/hs-bright-bridal-demo/icon.svg"}],["$","$L17","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"a":"$@19","u":"$@1a","b":"3b1U5hTSzOkxsephAgwU7"}
+11:null
+9:300
+1a:true
+9:C
+19:0
+b:"$undefined"
+8:"$undefined"
+18:"$undefined"
+12:"$undefined"
